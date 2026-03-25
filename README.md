@@ -23,7 +23,7 @@ flow through the income statement, balance sheet, and AFN calculation in real ti
 ## How to use
 
 Open the live tool here:  
-👉 **https://kadickson.github.io/mg473-class8-finance-tool**
+👉 **(https://krysd09.github.io/mg473-class8-finance-tool/)**
 
 No login, no download, no installation — works in any browser.
 
